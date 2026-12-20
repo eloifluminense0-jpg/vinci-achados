@@ -11,6 +11,7 @@
 a{color:inherit}.announcement{background:#111;color:#fff;text-align:center;padding:11px 16px;font-size:12px;letter-spacing:.13em;font-weight:800}.announcement b{color:var(--gold)}
 header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1180px;margin:auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:25px;font-weight:950;letter-spacing:-1.5px}.brand span{color:var(--orange)}.cart-btn,.primary{border:0;border-radius:7px;background:var(--ink);color:white;padding:12px 17px;font-weight:800;cursor:pointer}.hero{background:radial-gradient(ellipse at 80% 20%,#5b4024 0,transparent 40%),linear-gradient(115deg,#171717,#28231d);color:white;padding:76px 22px}.hero-inner{max-width:1136px;margin:auto}.eyebrow{color:var(--gold);font-size:11px;font-weight:900;letter-spacing:.22em}.hero h1{font-size:clamp(38px,7vw,76px);line-height:.98;letter-spacing:-.055em;max-width:760px;margin:18px 0}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{color:#d4d0ca;max-width:520px;line-height:1.7}.hero-note{display:inline-block;margin-top:20px;border:1px solid #665238;border-radius:30px;padding:10px 15px;color:#f5d9a6;font-size:12px}
 main{max-width:1180px;margin:42px auto;padding:0 22px}.tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}.search{flex:1;min-width:220px;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:white;font-size:14px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filters button{border:1px solid var(--line);background:white;border-radius:30px;padding:11px 15px;cursor:pointer}.filters button.active{background:var(--ink);color:white;border-color:var(--ink)}.heading{display:flex;justify-content:space-between;align-items:end;margin:28px 0 18px}.heading h2{font-size:25px;letter-spacing:-.04em;margin:0}.heading small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:17px}.product{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .2s,box-shadow .2s}.product:hover{transform:translateY(-4px);box-shadow:0 12px 30px #21180c12}.visual{height:190px;display:grid;place-items:center;background:linear-gradient(145deg,#f4f1eb,#e9e4da);font-size:76px}.details{padding:17px}.tag{font-size:10px;font-weight:900;letter-spacing:.1em;color:#9b5b16;background:#fff0d9;padding:6px 8px;border-radius:4px}.details h3{font-size:16px;line-height:1.35;min-height:43px;margin:14px 0 5px}.category{font-size:12px;color:var(--muted)}.price{font-size:24px;font-weight:900;margin:14px 0}.add{width:100%;padding:12px;border:0;border-radius:6px;background:var(--orange);font-weight:900;cursor:pointer}.add:hover{background:var(--gold)}.empty{grid-column:1/-1;padding:35px;text-align:center;color:var(--muted);background:white;border-radius:10px}.cart-panel{margin:48px 0;background:white;border:1px solid var(--line);border-radius:12px;padding:22px}.cart-panel h2{margin:0 0 12px}.cart-row{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}.remove{border:0;background:#f2eee8;border-radius:5px;padding:5px 9px;cursor:pointer}.cart-total{font-size:22px;font-weight:900;text-align:right;margin:20px 0}.checkout-note{color:var(--muted);font-size:12px;line-height:1.5;margin-top:12px}footer{background:#171717;color:#ddd;padding:34px 22px;text-align:center}footer strong{color:var(--gold)}footer p{font-size:13px;color:#aaa}
+.modal-backdrop{position:fixed;inset:0;background:#00000080;display:none;align-items:center;justify-content:center;padding:18px;z-index:30}.modal-backdrop.open{display:flex}.modal{width:100%;max-width:460px;background:#fff;border-radius:12px;padding:22px;border:1px solid var(--line);max-height:90vh;overflow:auto}.modal h3{margin:0 0 14px}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;font-size:13px;font-weight:700}.field input{padding:11px 12px;border:1px solid var(--line);border-radius:7px;font-size:14px}.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}.secondary{border:1px solid var(--line);background:#fff;border-radius:7px;padding:11px 15px;font-weight:700;cursor:pointer}.pix-box{margin-top:14px;background:#faf8f4;border:1px solid var(--line);border-radius:8px;padding:14px;font-size:13px;text-align:center}.pix-box img{max-width:210px;width:100%;border-radius:8px;border:1px solid var(--line);background:#fff;margin:10px auto;display:block}.pix-box textarea{width:100%;min-height:76px;margin-top:8px;padding:10px;border:1px solid var(--line);border-radius:6px;font-family:monospace;font-size:12px}.copy-btn{width:100%;margin-top:8px;padding:11px;border:0;border-radius:6px;background:var(--orange);font-weight:900;cursor:pointer}.pix-box pre{white-space:pre-wrap;word-break:break-word;background:#171717;color:#f5f5f5;padding:10px;border-radius:6px;font-size:11px;max-height:200px;overflow:auto;text-align:left}
 @media(max-width:600px){.hero{padding:55px 22px}.nav{padding:15px}.brand{font-size:21px}.heading{align-items:start;gap:8px;flex-direction:column}}
 </style></head>
 <body>
@@ -19,8 +20,26 @@ main{max-width:1180px;margin:42px auto;padding:0 22px}.tools{display:flex;gap:12
 <section class="hero"><div class="hero-inner"><div class="eyebrow">CURADORIA DE ACHADOS</div><h1>Coisas boas.<br><em>Preços que surpreendem.</em></h1><p>Explore tecnologia, casa e produtos selecionados. Encontre seu próximo achado na VINCI.</p><div class="hero-note">BLACK DE FIM DE ANO • OFERTAS EM DESTAQUE</div></div></section>
 <main><div class="tools"><input id="search" class="search" type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos"></div><div class="filters" id="filters"></div>
 <div class="heading"><h2>Achados em destaque</h2><small id="resultCount"></small></div><section class="grid" id="products"></section>
-<section class="cart-panel" id="carrinho"><h2>Sua sacola</h2><div id="items">Sua sacola está vazia.</div><div class="cart-total" id="total">Total: R$ 0,00</div><button class="primary" onclick="checkout()">Continuar para pagamento</button><p class="checkout-note">Esta é uma vitrine demonstrativa. O checkout ainda não está conectado a um gateway; nenhum pagamento será cobrado nesta versão.</p></section>
+<section class="cart-panel" id="carrinho"><h2>Sua sacola</h2><div id="items">Sua sacola está vazia.</div><div class="cart-total" id="total">Total: R$ 0,00</div><button class="primary" onclick="openCheckout()">Continuar para pagamento (Pix)</button><p class="checkout-note">Pagamento Pix processado via backend na Vercel conectado à Velani Pagamentos.</p></section>
 </main><footer><div class="brand">VINCI <strong>ACHADOS.</strong></div><p>Seu próximo achado começa aqui.</p><p>© 2026 VINCI ACHADOS</p></footer>
+
+<div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">Finalizar compra via Pix</h3>
+    <form id="checkoutForm">
+      <div class="field"><label for="custName">Nome completo *</label><input id="custName" required placeholder="Ex.: João Silva"></div>
+      <div class="field"><label for="custEmail">E-mail</label><input id="custEmail" type="email" placeholder="joao@email.com"></div>
+      <div class="field"><label for="custPhone">Telefone com DDD</label><input id="custPhone" placeholder="11999999999"></div>
+      <div class="field"><label for="custCpf">CPF</label><input id="custCpf" placeholder="12345678900"></div>
+      <div class="modal-actions">
+        <button type="button" class="secondary" onclick="closeCheckout()">Fechar</button>
+        <button type="submit" class="primary" id="submitPixBtn">Gerar Pix</button>
+      </div>
+    </form>
+    <div id="pixResult" class="pix-box" style="display:none"></div>
+  </div>
+</div>
+
 <script>
 const products=[
 {id:1,name:"Placa de vídeo Radeon RX 7600",price:1289.33,category:"Tecnologia",emoji:"🎮",tag:"OFERTA"},
@@ -36,6 +55,71 @@ let cart=[],category="Todos";
 const money=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 function render(){const cats=["Todos",...new Set(products.map(p=>p.category))];document.querySelector("#filters").innerHTML=cats.map(c=>'<button class="'+(category===c?'active':'')+'" data-cat="'+c+'">'+c+'</button>').join("");document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{category=b.dataset.cat;render()});const q=document.querySelector("#search").value.toLocaleLowerCase("pt-BR");const list=products.filter(p=>(category==="Todos"||p.category===category)&&p.name.toLocaleLowerCase("pt-BR").includes(q));document.querySelector("#resultCount").textContent=list.length+" produtos";document.querySelector("#products").innerHTML=list.length?list.map(p=>'<article class="product"><div class="visual" aria-hidden="true">'+p.emoji+'</div><div class="details"><span class="tag">'+p.tag+'</span><h3>'+p.name+'</h3><div class="category">'+p.category+'</div><div class="price">'+money(p.price)+'</div><button class="add" data-add="'+p.id+'">Adicionar à sacola</button></div></article>').join(""):'<div class="empty">Nenhum produto encontrado.</div>';document.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>{cart.push(products.find(p=>p.id===Number(b.dataset.add)));updateCart()});updateCart()}
 function updateCart(){document.querySelector("#count").textContent=cart.length;document.querySelector("#items").innerHTML=cart.length?cart.map((p,i)=>'<div class="cart-row"><span>'+p.name+'<br>'+money(p.price)+'</span><button class="remove" data-remove="'+i+'">Remover</button></div>').join(""):"Sua sacola está vazia.";document.querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>{cart.splice(Number(b.dataset.remove),1);updateCart()});document.querySelector("#total").textContent="Total: "+money(cart.reduce((s,p)=>s+p.price,0))}
-function checkout(){if(!cart.length){alert("Adicione um produto à sacola primeiro.");return}alert("O checkout da VINCI ACHADOS ainda será integrado à Velani Pay. Nenhuma cobrança foi iniciada.")}
+
+function openCheckout(){
+  if(!cart.length){alert("Adicione um produto à sacola primeiro.");return}
+  document.querySelector("#pixResult").style.display="none";
+  document.querySelector("#pixResult").innerHTML="";
+  document.querySelector("#checkoutModal").classList.add("open");
+}
+function closeCheckout(){document.querySelector("#checkoutModal").classList.remove("open")}
+
+async function copyPix(code, btn){
+  try{
+    await navigator.clipboard.writeText(code);
+    btn.textContent="Código copiado!";
+    setTimeout(()=>btn.textContent="Copiar código Pix",2000);
+  }catch{
+    const ta=document.querySelector("#pixCodeArea");
+    ta.select();
+    document.execCommand("copy");
+  }
+}
+
+document.querySelector("#checkoutForm").addEventListener("submit",async(e)=>{
+  e.preventDefault();
+  const btn=document.querySelector("#submitPixBtn");
+  const box=document.querySelector("#pixResult");
+  btn.disabled=true;btn.textContent="Gerando...";
+  box.style.display="block";box.innerHTML="Aguardando resposta da Velani...";
+  try{
+    const res=await fetch("/api/criar-cobranca",{
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({
+        items:cart.map(p=>p.id),
+        customer:{
+          name:document.querySelector("#custName").value,
+          email:document.querySelector("#custEmail").value,
+          phone:document.querySelector("#custPhone").value,
+          cpf:document.querySelector("#custCpf").value
+        }
+      })
+    });
+    const result=await res.json();
+    if(!res.ok||!result.success){
+      box.innerHTML="<strong>Erro:</strong> "+(result.error||"Falha ao criar cobrança")+"<pre>"+JSON.stringify(result.details||result,null,2)+"</pre>";
+      return;
+    }
+    const tx=result.data||{};
+    const pixCode=tx.pixQrCode||"";
+    const qrImg=tx.pixQrCodeImage||"";
+    const exp=tx.expiresAt?new Date(tx.expiresAt).toLocaleString("pt-BR"):"";
+
+    box.innerHTML="<strong>Pix gerado com sucesso!</strong>"+
+      (tx.amount?'<div>Valor: <b>'+money(tx.amount/100)+'</b></div>':"")+
+      (exp?'<div style="font-size:12px;color:#777;margin-top:4px">Expira em: '+exp+'</div>':"")+
+      (qrImg?'<img src="'+qrImg+'" alt="QR Code Pix">':"")+
+      (pixCode?'<label style="display:block;text-align:left;margin-top:8px;font-weight:700">Pix Copia e Cola:</label><textarea id="pixCodeArea" readonly onclick="this.select()">'+pixCode+'</textarea><button type="button" class="copy-btn" id="copyPixBtn">Copiar código Pix</button>':"");
+
+    const copyBtn=document.querySelector("#copyPixBtn");
+    if(copyBtn)copyBtn.onclick=()=>copyPix(pixCode,copyBtn);
+  }catch(err){
+    box.innerHTML="<strong>Erro de rede:</strong> "+err.message;
+  }finally{
+    btn.disabled=false;btn.textContent="Gerar Pix";
+  }
+});
+
 document.querySelector("#search").addEventListener("input",render);render();
 </script></body></html>
