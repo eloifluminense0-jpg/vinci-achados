@@ -58,8 +58,8 @@ export default async function handler(req, res) {
       });
     }
 
-    const docDigits = customer.cpf ? String(customer.cpf).replace(/\\D/g, "") : "";
-    const phoneDigits = customer.phone ? String(customer.phone).replace(/\\D/g, "") : "";
+    const docDigits = customer.cpf ? String(customer.cpf).replace(/\D/g, "") : "";
+    const phoneDigits = customer.phone ? String(customer.phone).replace(/\D/g, "") : "";
     const externalId = `vinci-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
 
     const payload = {
