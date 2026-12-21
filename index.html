@@ -3,70 +3,41 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="SELEÇÃO 24 — curadoria de achados em tecnologia, casa e eletrodomésticos.">
-<meta name="theme-color" content="#171717">
-<title>SELEÇÃO 24 — Curadoria de achados</title>
+<meta name="theme-color" content="#171717"><title>SELEÇÃO 24 — Curadoria de achados</title>
 <style>
 :root{--ink:#171717;--muted:#777;--paper:#f6f5f2;--orange:#f28b24;--gold:#ffc247;--line:#e8e5df}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}
-a{color:inherit}.announcement{background:#111;color:#fff;text-align:center;padding:10px 16px;font-size:12px;letter-spacing:.12em;font-weight:700}.announcement b{color:var(--gold)}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1180px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:inline-flex;align-items:center;gap:10px;font-size:23px;font-weight:900;letter-spacing:-1px}.brand span{color:var(--orange)}.brand-logo{height:34px;width:auto;border-radius:6px;object-fit:contain;display:none}.cart-btn,.primary{border:0;border-radius:7px;background:var(--ink);color:white;padding:12px 17px;font-weight:800;cursor:pointer}
-.hero{background:#f3f1ec;border-bottom:1px solid var(--line);padding:56px 22px}.hero-inner{max-width:1136px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}.eyebrow{color:var(--orange);font-size:11px;font-weight:800;letter-spacing:.18em}.hero h1{font-size:clamp(36px,6vw,64px);line-height:1;letter-spacing:-.045em;margin:14px 0}.hero p{color:#555;max-width:460px;line-height:1.65;margin:0}.hero-tag{display:inline-block;margin-top:20px;border:1px solid #d5cfc4;border-radius:30px;padding:8px 14px;color:#333;font-size:12px;background:#fff}.hero-media{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#ebe8e1;aspect-ratio:16/9}.hero-media img{width:100%;height:100%;object-fit:cover;display:block}
-main{max-width:1180px;margin:42px auto;padding:0 22px}.tools{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}.search{flex:1;min-width:220px;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:white;font-size:14px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filters button{border:1px solid var(--line);background:white;border-radius:30px;padding:10px 15px;cursor:pointer}.filters button.active{background:var(--ink);color:white;border-color:var(--ink)}.heading{display:flex;justify-content:space-between;align-items:end;margin:24px 0 18px}.heading h2{font-size:24px;letter-spacing:-.035em;margin:0}.heading small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:17px}.product{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .2s,box-shadow .2s}.product:hover{transform:translateY(-3px);box-shadow:0 10px 26px #21180c10}.visual{height:195px;display:grid;place-items:center;background:#f7f5f0;font-size:72px;overflow:hidden}.visual img{width:100%;height:100%;object-fit:contain;padding:12px;display:block}.details{padding:17px}.tag{font-size:10px;font-weight:800;letter-spacing:.08em;color:#9b5b16;background:#fff0d9;padding:5px 8px;border-radius:4px}.details h3{font-size:16px;line-height:1.35;min-height:43px;margin:12px 0 5px}.category{font-size:12px;color:var(--muted)}.price{font-size:23px;font-weight:900;margin:14px 0}.add{width:100%;padding:12px;border:0;border-radius:6px;background:var(--orange);color:#111;font-weight:900;cursor:pointer}.add:hover{background:var(--gold)}.empty{grid-column:1/-1;padding:35px;text-align:center;color:var(--muted);background:white;border-radius:10px}.cart-panel{margin:48px 0;background:white;border:1px solid var(--line);border-radius:12px;padding:22px}.cart-panel h2{margin:0 0 12px}.cart-row{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}.remove{border:0;background:#f2eee8;border-radius:5px;padding:5px 9px;cursor:pointer}.cart-total{font-size:22px;font-weight:900;text-align:right;margin:20px 0}.checkout-note{color:var(--muted);font-size:12px;line-height:1.5;margin-top:12px}footer{background:#171717;color:#ddd;padding:34px 22px;text-align:center}footer strong{color:var(--gold)}footer p{font-size:13px;color:#aaa}
-.modal-backdrop{position:fixed;inset:0;background:#00000080;display:none;align-items:center;justify-content:center;padding:18px;z-index:30}.modal-backdrop.open{display:flex}.modal{width:100%;max-width:460px;background:#fff;border-radius:12px;padding:22px;border:1px solid var(--line);max-height:90vh;overflow:auto}.modal h3{margin:0 0 14px}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;font-size:13px;font-weight:700}.field input{padding:11px 12px;border:1px solid var(--line);border-radius:7px;font-size:14px}.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}.secondary{border:1px solid var(--line);background:#fff;border-radius:7px;padding:11px 15px;font-weight:700;cursor:pointer}.pix-box{margin-top:14px;background:#faf8f4;border:1px solid var(--line);border-radius:8px;padding:14px;font-size:13px;text-align:center}.pix-box img{max-width:220px;width:100%;border-radius:8px;border:1px solid var(--line);background:#fff;margin:10px auto;display:block}.pix-box textarea{width:100%;min-height:76px;margin-top:8px;padding:10px;border:1px solid var(--line);border-radius:6px;font-family:monospace;font-size:12px}.copy-btn{width:100%;margin-top:8px;padding:11px;border:0;border-radius:6px;background:var(--orange);font-weight:900;cursor:pointer}.pix-box pre{white-space:pre-wrap;word-break:break-word;background:#171717;color:#f5f5f5;padding:10px;border-radius:6px;font-size:11px;max-height:200px;overflow:auto;text-align:left}
-@media(max-width:820px){.hero-inner{grid-template-columns:1fr}}
-@media(max-width:600px){.hero{padding:40px 22px}.nav{padding:15px}.brand{font-size:20px}.heading{align-items:start;gap:8px;flex-direction:column}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}button,input{font:inherit}button{cursor:pointer}
+.announcement{background:#111;color:#fff;text-align:center;padding:10px;font-size:12px;letter-spacing:.12em}.announcement b{color:var(--gold)}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1180px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:23px;font-weight:900;letter-spacing:-1px}.brand span{color:var(--orange)}.cart-btn,.primary{border:0;border-radius:7px;background:var(--ink);color:white;padding:12px 17px;font-weight:800}
+.hero{background:#f3f1ec;border-bottom:1px solid var(--line);padding:56px 22px}.hero-inner{max-width:1136px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}.eyebrow{color:var(--orange);font-size:11px;font-weight:800;letter-spacing:.18em}.hero h1{font-size:clamp(36px,6vw,64px);line-height:1;margin:14px 0}.hero p{color:#555;max-width:460px;line-height:1.65}.hero-tag{display:inline-block;margin-top:12px;border:1px solid #d5cfc4;border-radius:30px;padding:8px 14px;background:white;font-size:12px}.hero-media{border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:#ebe8e1}.hero-media img{width:100%;height:100%;object-fit:cover;display:block}
+main{max-width:1180px;margin:42px auto;padding:0 22px}.tools{display:flex;gap:12px;margin-bottom:18px}.search{flex:1;min-width:220px;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:white}.filters{display:flex;gap:8px;flex-wrap:wrap}.filters button{border:1px solid var(--line);background:white;border-radius:30px;padding:10px 15px}.filters button.active{background:var(--ink);color:white}.heading{display:flex;justify-content:space-between;align-items:end;margin:24px 0 18px}.heading h2{font-size:24px;margin:0}.heading small,.category{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:17px}.product{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.visual{height:195px;display:grid;place-items:center;background:#f7f5f0;font-size:72px;overflow:hidden}.visual img{width:100%;height:100%;object-fit:contain;padding:12px}.details{padding:17px}.tag{font-size:10px;font-weight:800;color:#9b5b16;background:#fff0d9;padding:5px 8px;border-radius:4px}.details h3{font-size:16px;line-height:1.35;min-height:43px;margin:12px 0 5px}.price{font-size:23px;font-weight:900;margin:14px 0}.add{width:100%;padding:12px;border:0;border-radius:6px;background:var(--orange);font-weight:900}.empty{grid-column:1/-1;padding:35px;text-align:center;background:white;border-radius:10px}
+.cart-panel{margin:48px 0;background:white;border:1px solid var(--line);border-radius:12px;padding:22px}.cart-panel h2{margin:0 0 12px}.cart-row{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}.remove,.secondary{border:1px solid var(--line);background:#fff;border-radius:6px;padding:7px 10px}.cart-total{font-size:22px;font-weight:900;text-align:right;margin:20px 0}.checkout-note{color:var(--muted);font-size:12px;line-height:1.5}
+footer{background:#171717;color:#ddd;padding:34px 22px;text-align:center}footer p{font-size:13px;color:#aaa}
+.modal-backdrop{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:18px;z-index:30}.modal-backdrop.open{display:flex}.modal{width:100%;max-width:460px;background:#fff;border-radius:12px;padding:22px;max-height:90vh;overflow:auto}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;font-size:13px;font-weight:700}.field input{padding:11px 12px;border:1px solid var(--line);border-radius:7px}.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}.pix-box{margin-top:14px;background:#faf8f4;border:1px solid var(--line);border-radius:8px;padding:14px;font-size:13px;text-align:center;overflow-wrap:anywhere}.pix-box img{max-width:220px;width:100%;margin:10px auto;display:block}.pix-box textarea{width:100%;min-height:76px;margin-top:8px;padding:10px;border:1px solid var(--line);border-radius:6px;font:12px monospace}.copy-btn{width:100%;margin-top:8px;padding:11px;border:0;border-radius:6px;background:var(--orange);font-weight:900}.error{color:#a32020}.status{font-weight:800}
+@media(max-width:820px){.hero-inner{grid-template-columns:1fr}}@media(max-width:600px){.hero{padding:40px 22px}.nav{padding:15px}.brand{font-size:20px}.heading{align-items:start;gap:8px;flex-direction:column}}
 </style></head>
 <body>
 <div class="announcement"><b>SELEÇÃO 24</b> · ACHADOS EM TECNOLOGIA E CASA</div>
-<header>
-  <div class="nav">
-    <div class="brand">
-      <img id="brandLogo" class="brand-logo" src="/imagens/logo.jpg" alt="SELEÇÃO 24" onload="this.style.display='block';document.querySelector('#brandText').style.display='none'" onerror="this.remove()">
-      <span id="brandText">SELEÇÃO <span>24</span></span>
-    </div>
-    <button class="cart-btn" onclick="document.querySelector('#carrinho').scrollIntoView({behavior:'smooth'})">Sacola (<span id="count">0</span>)</button>
-  </div>
-</header>
-<section class="hero">
-  <div class="hero-inner">
-    <div>
-      <div class="eyebrow">CURADORIA DE ACHADOS</div>
-      <h1>SELEÇÃO 24</h1>
-      <p>Os melhores achados de tecnologia e casa, selecionados a dedo.</p>
-      <div class="hero-tag">Black de fim de ano · Até 40% off</div>
-    </div>
-    <div class="hero-media">
-      <img src="/imagens/banner.jpeg" alt="Banner SELEÇÃO 24" onerror="this.parentElement.style.display='none'">
-    </div>
-  </div>
-</section>
+<header><div class="nav"><div class="brand">SELEÇÃO <span>24</span></div><button class="cart-btn" onclick="document.querySelector('#carrinho').scrollIntoView({behavior:'smooth'})">Sacola (<span id="count">0</span>)</button></div></header>
+<section class="hero"><div class="hero-inner"><div><div class="eyebrow">CURADORIA DE ACHADOS</div><h1>SELEÇÃO 24</h1><p>Os melhores achados de tecnologia e casa, selecionados a dedo.</p><div class="hero-tag">Ofertas em destaque</div></div><div class="hero-media"><img src="/imagens/banner.jpeg" alt="Banner SELEÇÃO 24" onerror="this.parentElement.hidden=true"></div></div></section>
 <main>
-  <div class="tools"><input id="search" class="search" type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos"></div>
-  <div class="filters" id="filters"></div>
-  <div class="heading"><h2>Em destaque</h2><small id="resultCount"></small></div>
-  <section class="grid" id="products"></section>
-  <section class="cart-panel" id="carrinho"><h2>Sua sacola</h2><div id="items">Sua sacola está vazia.</div><div class="cart-total" id="total">Total: R$ 0,00</div><button class="primary" onclick="openCheckout()">Continuar para pagamento (Pix)</button><p class="checkout-note">Pagamento Pix processado via backend na Vercel conectado à Velani Pagamentos.</p></section>
+<div class="tools"><input id="search" class="search" type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos"></div><div class="filters" id="filters"></div>
+<div class="heading"><h2>Em destaque</h2><small id="resultCount"></small></div><section class="grid" id="products"></section>
+<section class="cart-panel" id="carrinho"><h2>Sua sacola</h2><div id="items">Sua sacola está vazia.</div><div class="cart-total" id="total">Total: R$ 0,00</div><button class="primary" onclick="openCheckout()">Continuar para pagamento (Pix)</button><p class="checkout-note">O pagamento é solicitado à Velani Pagamentos. O pedido só deve ser considerado pago após confirmação da transação.</p></section>
 </main>
-<footer><div class="brand" style="justify-content:center">SELEÇÃO <span>24</span></div><p>Curadoria de achados.</p><p>© 2026 SELEÇÃO 24</p></footer>
-
-<div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-  <div class="modal">
-    <h3 id="modalTitle">Finalizar compra via Pix</h3>
-    <form id="checkoutForm">
-      <div class="field"><label for="custName">Nome completo *</label><input id="custName" required placeholder="Ex.: João Silva"></div>
-      <div class="field"><label for="custEmail">E-mail</label><input id="custEmail" type="email" placeholder="joao@email.com"></div>
-      <div class="field"><label for="custPhone">Telefone com DDD</label><input id="custPhone" placeholder="11999999999"></div>
-      <div class="field"><label for="custCpf">CPF</label><input id="custCpf" placeholder="12345678900"></div>
-      <div class="modal-actions">
-        <button type="button" class="secondary" onclick="closeCheckout()">Fechar</button>
-        <button type="submit" class="primary" id="submitPixBtn">Gerar Pix</button>
-      </div>
-    </form>
-    <div id="pixResult" class="pix-box" style="display:none"></div>
-  </div>
-</div>
-
+<footer><div class="brand">SELEÇÃO <span>24</span></div><p>Curadoria de achados.</p><p>© 2026 SELEÇÃO 24</p></footer>
+<div class="modal-backdrop" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal">
+<h3 id="modalTitle">Finalizar compra via Pix</h3>
+<form id="checkoutForm">
+<div class="field"><label for="custName">Nome completo *</label><input id="custName" required minlength="2" autocomplete="name" placeholder="Ex.: João Silva"></div>
+<div class="field"><label for="custEmail">E-mail</label><input id="custEmail" type="email" autocomplete="email" placeholder="joao@email.com"></div>
+<div class="field"><label for="custPhone">Telefone com DDD</label><input id="custPhone" inputmode="tel" autocomplete="tel" placeholder="11999999999"></div>
+<div class="field"><label for="custCpf">CPF</label><input id="custCpf" inputmode="numeric" placeholder="Somente números"></div>
+<div class="modal-actions"><button type="button" class="secondary" onclick="closeCheckout()">Fechar</button><button type="submit" class="primary" id="submitPixBtn">Gerar Pix</button></div>
+</form><div id="pixResult" class="pix-box" hidden aria-live="polite"></div>
+</div></div>
 <script>
+"use strict";
 const products=[
 {id:1,name:"Placa de vídeo Radeon RX 7600",price:1289.33,category:"Tecnologia",img:"/imagens/PLACADEVIDEO.JPG",emoji:"🎮",tag:"OFERTA"},
 {id:2,name:"iPhone 16",price:3230,category:"Tecnologia",img:"/imagens/iphone.JPG",emoji:"📱",tag:"OFERTA"},
@@ -79,81 +50,57 @@ const products=[
 ];
 let cart=[],category="Todos";
 const money=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
-function escapeAttr(s){return String(s).replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;")}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function render(){
-  const cats=["Todos",...new Set(products.map(p=>p.category))];
-  document.querySelector("#filters").innerHTML=cats.map(c=>'<button class="'+(category===c?'active':'')+'" data-cat="'+escapeAttr(c)+'">'+c+'</button>').join("");
-  document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{category=b.dataset.cat;render()});
-  const q=document.querySelector("#search").value.toLocaleLowerCase("pt-BR");
-  const list=products.filter(p=>(category==="Todos"||p.category===category)&&p.name.toLocaleLowerCase("pt-BR").includes(q));
-  document.querySelector("#resultCount").textContent=list.length+" produtos";
-  document.querySelector("#products").innerHTML=list.length?list.map(p=>{
-    const visual=p.img
-      ?'<img src="'+escapeAttr(p.img)+'" alt="'+escapeAttr(p.name)+'" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement(\'span\'),{textContent:\''+p.emoji+'\'}))">'
-      :'<span aria-hidden="true">'+p.emoji+'</span>';
-    return '<article class="product"><div class="visual">'+visual+'</div><div class="details"><span class="tag">'+p.tag+'</span><h3>'+p.name+'</h3><div class="category">'+p.category+'</div><div class="price">'+money(p.price)+'</div><button class="add" data-add="'+p.id+'">Adicionar à sacola</button></div></article>';
-  }).join(""):'<div class="empty">Nenhum produto encontrado.</div>';
-  document.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>{cart.push(products.find(p=>p.id===Number(b.dataset.add)));updateCart()});
-  updateCart();
+ const cats=["Todos",...new Set(products.map(p=>p.category))];
+ document.querySelector("#filters").innerHTML=cats.map(c=>'<button type="button" class="'+(category===c?"active":"")+'" data-cat="'+esc(c)+'">'+esc(c)+'</button>').join("");
+ document.querySelectorAll("[data-cat]").forEach(b=>b.addEventListener("click",()=>{category=b.dataset.cat;render()}));
+ const q=document.querySelector("#search").value.toLocaleLowerCase("pt-BR");
+ const list=products.filter(p=>(category==="Todos"||p.category===category)&&p.name.toLocaleLowerCase("pt-BR").includes(q));
+ document.querySelector("#resultCount").textContent=list.length+" produtos";
+ document.querySelector("#products").innerHTML=list.length?list.map(p=>'<article class="product"><div class="visual"><img src="'+esc(p.img)+'" alt="'+esc(p.name)+'" loading="lazy" onerror="this.replaceWith(document.createTextNode('+JSON.stringify(p.emoji)+'))"></div><div class="details"><span class="tag">'+esc(p.tag)+'</span><h3>'+esc(p.name)+'</h3><div class="category">'+esc(p.category)+'</div><div class="price">'+money(p.price)+'</div><button class="add" data-add="'+p.id+'">Adicionar à sacola</button></div></article>').join(""):'<div class="empty">Nenhum produto encontrado.</div>';
+ document.querySelectorAll("[data-add]").forEach(b=>b.addEventListener("click",()=>{const p=products.find(x=>x.id===Number(b.dataset.add));if(p){cart.push(p);updateCart()}}));
+ updateCart();
 }
 function updateCart(){
-  document.querySelector("#count").textContent=cart.length;
-  document.querySelector("#items").innerHTML=cart.length?cart.map((p,i)=>'<div class="cart-row"><span>'+p.name+'<br>'+money(p.price)+'</span><button class="remove" data-remove="'+i+'">Remover</button></div>').join(""):"Sua sacola está vazia.";
-  document.querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>{cart.splice(Number(b.dataset.remove),1);updateCart()});
-  document.querySelector("#total").textContent="Total: "+money(cart.reduce((s,p)=>s+p.price,0));
+ document.querySelector("#count").textContent=cart.length;
+ document.querySelector("#items").innerHTML=cart.length?cart.map((p,i)=>'<div class="cart-row"><span>'+esc(p.name)+'<br>'+money(p.price)+'</span><button class="remove" data-remove="'+i+'">Remover</button></div>').join(""):"Sua sacola está vazia.";
+ document.querySelectorAll("[data-remove]").forEach(b=>b.addEventListener("click",()=>{cart.splice(Number(b.dataset.remove),1);updateCart()}));
+ document.querySelector("#total").textContent="Total: "+money(cart.reduce((s,p)=>s+p.price,0));
 }
-
 function openCheckout(){
-  if(!cart.length){alert("Adicione um produto à sacola primeiro.");return}
-  document.querySelector("#pixResult").style.display="none";
-  document.querySelector("#pixResult").innerHTML="";
-  document.querySelector("#checkoutModal").classList.add("open");
+ if(!cart.length){alert("Adicione um produto à sacola primeiro.");return}
+ document.querySelector("#pixResult").hidden=true;document.querySelector("#pixResult").replaceChildren();
+ document.querySelector("#checkoutModal").classList.add("open");
 }
 function closeCheckout(){document.querySelector("#checkoutModal").classList.remove("open")}
-
-async function copyPix(code, btn){
-  try{
-    await navigator.clipboard.writeText(code);
-    btn.textContent="Código copiado!";
-    setTimeout(()=>btn.textContent="Copiar código Pix",2000);
-  }catch{
-    const ta=document.querySelector("#pixCodeArea");
-    ta.select();
-    document.execCommand("copy");
-  }
+async function copyPix(code,btn){
+ try{await navigator.clipboard.writeText(code);btn.textContent="Código copiado!";}
+ catch{const area=document.querySelector("#pixCodeArea");area.focus();area.select();document.execCommand("copy");btn.textContent="Copie o código selecionado";}
 }
-
-document.querySelector("#checkoutForm").addEventListener("submit",async(e)=>{
-  e.preventDefault();
-  const btn=document.querySelector("#submitPixBtn");
-  const box=document.querySelector("#pixResult");
-  btn.disabled=true;btn.textContent="Gerando...";
-  box.style.display="block";box.innerHTML="Aguardando resposta da Velani...";
-  try{
-    const res=await fetch("/api/criar-cobranca",{
-      method:"POST",
-      headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({
-        items:cart.map(p=>p.id),
-        customer:{
-          name:document.querySelector("#custName").value,
-          email:document.querySelector("#custEmail").value,
-          phone:document.querySelector("#custPhone").value,
-          cpf:document.querySelector("#custCpf").value
-        }
-      })
-    });
-    const result=await res.json();
-    if(!res.ok||!result.success){
-      box.innerHTML="<strong>Erro:</strong> "+(result.error||"Falha ao criar cobrança")+"<pre>"+JSON.stringify(result.details||result,null,2)+"</pre>";
-      return;
-    }
-    const tx=result.data||{};
-    const pixCode=tx.pixQrCode||"";
-    const fallbackQr=pixCode?"https://api.qrserver.com/v1/create-qr-code/?size=240x240&data="+encodeURIComponent(pixCode):"";
-    const qrImg=tx.pixQrCodeImage||fallbackQr;
-    const exp=tx.expiresAt?new Date(tx.expiresAt).toLocaleString("pt-BR"):"";
-
-    box.innerHTML=
-      "<strong>Pix gerado com sucesso!</strong>"+
-      (tx.amount
+function showPix(data){
+ const box=document.querySelector("#pixResult");box.replaceChildren();box.hidden=false;
+ const title=document.createElement("strong");title.textContent="Cobrança Pix criada";box.append(title);
+ if(data.status){const s=document.createElement("p");s.className="status";s.textContent="Status: "+data.status;box.append(s)}
+ if(data.pixQrCodeImage){const img=document.createElement("img");img.alt="QR Code Pix";img.src=data.pixQrCodeImage;box.append(img)}
+ if(data.pixQrCode){const label=document.createElement("p");label.textContent="Pix copia e cola:";box.append(label);const area=document.createElement("textarea");area.id="pixCodeArea";area.readOnly=true;area.value=data.pixQrCode;box.append(area);const copy=document.createElement("button");copy.type="button";copy.className="copy-btn";copy.textContent="Copiar código Pix";copy.addEventListener("click",()=>copyPix(data.pixQrCode,copy));box.append(copy)}
+ if(data.expiresAt){const exp=document.createElement("p");exp.textContent="Válido até: "+new Date(data.expiresAt).toLocaleString("pt-BR");box.append(exp)}
+ if(!data.pixQrCode&&!data.pixQrCodeImage){const warning=document.createElement("p");warning.className="error";warning.textContent="A Velani não retornou os dados do QR Code. Não faça um novo pagamento; confira a transação no painel da Velani.";box.append(warning)}
+}
+document.querySelector("#search").addEventListener("input",render);
+document.querySelector("#checkoutForm").addEventListener("submit",async e=>{
+ e.preventDefault();if(!cart.length)return;
+ const btn=document.querySelector("#submitPixBtn"),box=document.querySelector("#pixResult");
+ btn.disabled=true;btn.textContent="Gerando Pix...";box.hidden=false;box.textContent="Aguardando resposta da Velani...";
+ try{
+  const res=await fetch("/api/criar-cobranca",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({items:cart.map(p=>p.id),customer:{name:document.querySelector("#custName").value.trim(),email:document.querySelector("#custEmail").value.trim(),phone:document.querySelector("#custPhone").value.trim(),cpf:document.querySelector("#custCpf").value.trim()}})});
+  const result=await res.json().catch(()=>({error:"Resposta inválida do servidor."}));
+  if(!res.ok||result.success!==true){box.replaceChildren();box.hidden=false;const err=document.createElement("p");err.className="error";err.textContent=result.message||result.error||"Não foi possível gerar o Pix.";box.append(err);if(result.details){const details=document.createElement("pre");details.textContent=JSON.stringify(result.details,null,2);box.append(details)}return}
+  showPix(result.data||{});
+ }catch(err){box.replaceChildren();box.hidden=false;const msg=document.createElement("p");msg.className="error";msg.textContent="Falha de conexão. Confira sua internet e o status da cobrança antes de tentar novamente.";box.append(msg)}
+ finally{btn.disabled=false;btn.textContent="Gerar Pix"}
+});
+document.querySelector("#checkoutModal").addEventListener("click",e=>{if(e.target.id==="checkoutModal")closeCheckout()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCheckout()});
+render();
+</script></body></html>
